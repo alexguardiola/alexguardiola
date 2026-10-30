@@ -1,36 +1,26 @@
-![Banner](https://raw.githubusercontent.com/SaskullOps/SaskullOps/main/banner.svg)
+![Àlex Guardiola · Process automation for small businesses](https://raw.githubusercontent.com/alexguardiola/alexguardiola/main/banner.png)
 
-## Hi, I'm Alex
+## Hi, I'm Àlex
 
-I work in IT, coming from logistics operations. This is my learning notebook: I build in public the things I want to understand better, across **automation, homelab, security and AI**.
+I automate the repetitive work that eats a small business's day: invoices typed into the ERP by hand, the same customer questions answered over and over, reports copied between spreadsheets. I came to IT from logistics operations, so I start from the process and pick the tool after, sometimes a model, often a plain script.
 
-Right now I'm studying **AI engineering** and applying it in these projects as I go.
+Everything here is something I built and run. Write-ups, with what went wrong, live on [alexguardiola.dev](https://alexguardiola.dev).
 
-### What I'm building
+### Demos you can run
 
-- **QRFleet**: a fleet damage reporting app, built end to end for a logistics company and running in production. [qrfleet.com](https://qrfleet.com/es)
-- **A homelab that runs itself**: a Raspberry Pi with Docker, VPN-only access, backups, alerts and GitOps updates.
-- **A home SOC** with Wazuh and CrowdSec, plus CTF rooms to keep the offensive side in view.
-- **[homelab-ai-assistant](https://github.com/SaskullOps/homelab-ai-assistant)**: ask my homelab questions from an Apple Watch. A Siri Shortcut talks to n8n and any OpenAI-compatible model; the voice path is read-only and anything that changes something needs a tap on Telegram.
-- **AI agents and automations** with n8n, Hermes, LiteLLM and Langfuse, testing where AI helps and where a script is enough.
+- **[invoice-tray-demo](https://github.com/alexguardiola/invoice-tray-demo)**: invoices and delivery notes to an ERP-ready CSV. Every field cites the text it came from, and anything doubtful goes to a person.
+- **[whatsapp-support-demo](https://github.com/alexguardiola/whatsapp-support-demo)**: a WhatsApp support bot that only answers what it can cite from the business's own documents and hands the rest to reception.
+- **[homelab-ai-assistant](https://github.com/alexguardiola/homelab-ai-assistant)**: ask my home server questions from an Apple Watch. Read-only by voice; anything that changes something needs a tap on Telegram.
+- **[pi-kitchen-assistant](https://github.com/alexguardiola/pi-kitchen-assistant)**: a Telegram kitchen assistant for two on a Raspberry Pi, with recipes, pantry and shopping list.
 
-### Stack
+### In production
 
-- **Automation**: n8n • Power Platform • Telegram • Python
-- **Homelab**: Raspberry Pi • Docker Compose • Tailscale • Cloudflare Tunnel • Gitea
-- **Security**: Wazuh • CrowdSec • Vaultwarden • Pi-hole
-- **AI**: Hermes Agent • LiteLLM • Ollama • OpenRouter • Langfuse
-- **Product**: Next.js • FastAPI • PostgreSQL • Supabase • Hetzner
-- **Workspace**: CachyOS • Omarchy • Neovim • tmux • Obsidian • Claude Code
+- **[QRFleet](https://qrfleet.com/es)**: fleet damage reports from a QR on the vehicle to a signed PDF in the office inbox, built end to end for a logistics company.
 
-### Read more
+### Tools I use
 
-- [saskullops.github.io](https://saskullops.github.io): posts on what I built, why, and what went wrong
-- [Homelab write-up](https://saskullops.github.io/posts/my-homelab-stack-that-runs-itself/)
-- [Home SOC with Wazuh](https://saskullops.github.io/posts/home-soc-wazuh-homelab/)
+n8n · Python · Power Automate and Power BI · Next.js · FastAPI · PostgreSQL · Docker · local models with Ollama when the data is private
 
-### Find me
+### Contact
 
-- [LinkedIn](https://www.linkedin.com/in/saskullops)
-- [Blog](https://saskullops.github.io)
-- a.guardiola.m@gmail.com
+[alexguardiola.dev](https://alexguardiola.dev) · [LinkedIn](https://www.linkedin.com/in/alexguardioladev/) · a.guardiola.m@gmail.com
