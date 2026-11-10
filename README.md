@@ -23,4 +23,4 @@ n8n · Python · Power Automate and Power BI · Next.js · FastAPI · PostgreSQL
 
 ### Contact
 
-[alexguardiola.dev](https://alexguardiola.dev) · [LinkedIn](https://www.linkedin.com/in/alexguardioladev/) · a.guardiola.m@gmail.com
+[alexguardiola.dev](https://alexguardiola.dev) · [LinkedIn](https://www.linkedin.com/in/alexguardioladev/) · hello@alexguardiola.dev
